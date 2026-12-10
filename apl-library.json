@@ -3,7 +3,7 @@
  "package": "pygohcl",
  "version": "1.0.0",
  "title": "مكتبة pygohcl للغة APL",
- "description": "مكتبة pygohcl للغة APL. كلمات عربية للغة APL تلف حزمة pygohcl.",
+ "description": "تحليل ملفات إعداد HCL بأسماء عربية: السمات والكتل.",
  "entry": "pygohcl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
